@@ -1,0 +1,11 @@
+.DS_Store
+outputs/
+work/swiftcache/
+work/import-tests/*/check
+work/*.log
+work/frames/
+work/tap-frames/
+work/AppIcon.iconset/
+work/preview
+work/tap-preview
+work/tiles
